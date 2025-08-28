@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(86, 120, 115);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.container {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;    /* Centers vertically */
+  height: 100vh; /* Example: make container fill viewport height */
+}
+
+.item {
+  /* Styles for the centered item */
+  width: 100px;
+  height: 100px;
+  background-color: lightblue;
+}
+.he{
+    margin-top: 400px;
+}
